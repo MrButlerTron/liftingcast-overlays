@@ -126,3 +126,49 @@
 .current-lifter-banner-light-white {
   background-color: white;
 }
+
+.current-lifter-banner-cards-container {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 0.5rem;
+}
+
+.attempt-cards-group {
+  display: flex;
+  flex-direction: row;
+  gap: 0.25rem;
+}
+
+.attempt-card {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  text-align: center;
+  line-height: 24px;
+  text-transform: capitalize;
+}
+
+.attempt-card-red {
+  background: #ffdddd;
+  border: 1px solid #ff0000;
+}
+
+.attempt-card-yellow {
+  background: #fff9cc;
+  border: 1px solid #ffcc00;
+}
+
+.attempt-card-blue {
+  background: #dde6ff;
+  border: 1px solid #0044ff;
+}
+
+.attempt-card.inactive {
+  opacity: 0.4;
+}
+
+.logo {
+  max-width: 98%;
+  max-height: 100%;
+}

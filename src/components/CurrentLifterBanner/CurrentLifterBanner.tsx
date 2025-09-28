@@ -11,7 +11,7 @@ import { every, first } from "lodash";
 import classNames from "classnames";
 import "./CurrentLifterBanner.css";
 import React from "react";
-import logo from "/logo.svg";
+import logo from "/IronInitiation.svg";
 
 // @ts-expect-error types are not working for react-fitty
 import { ReactFitty } from "react-fitty";
@@ -196,6 +196,7 @@ const Light = ({
   const allSelected = every(
     refLights,
     (rl) => rl.decision === "good" || rl.decision === "bad"
+
   );
 
   return (
